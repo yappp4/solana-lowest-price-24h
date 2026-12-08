@@ -1,0 +1,6 @@
+[main fd402c0] Add local run logs
+ 4 files changed, 9 insertions(+)
+ create mode 100644 logs/git-commit.log
+ create mode 100644 logs/git-init.log
+ create mode 100644 logs/run-test-cwd-root.log
+ create mode 100644 logs/run-test.log
