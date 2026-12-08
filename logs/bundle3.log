@@ -1,0 +1,27 @@
+bundle: scanning 1 --session file for the work on /home/hatch/workspace/makefun/solana-lowest-price-24h-yapp …
+bundle: looking for the earlier sessions that wrote the files the build read from outside the repository (2 session files so far) …
+bundle: reading 2 session files …
+bundle: 2 session files found; looking for the instruction files the agent ran with …
+bundle: redacting 2 session files and 2 instruction files …
+bundle: packing 5 files into /home/hatch/workspace/makefun/solana-lowest-price-24h-bundle.tar.gz …
+bundle: still packing: writing the archive with tar (0 s into this step) …
+2 session file(s): 1 named with --session, 0 matched to the repository, 0 started above it and working on it, 1 the parent or a subagent of another (--no-family leaves them out)
+  sessions/muse-app/8b079d9f-c5e0-4f7f-a44e-7aaaef8a3d80.jsonl  muse-app  49 turns  147 lines kept, 2 earlier records (before this repository was first named; of them the developer message in force then is kept) left out
+    from /home/hatch/agents/agent-8b079d9f-c5e0-4f7f-a44e-7aaaef8a3d80/sessions/8b079d9f-c5e0-4f7f-a44e-7aaaef8a3d80.jsonl
+  sessions/muse-app/c78ab882-8355-4ba3-b97a-7cf0f69905b0.jsonl  muse-app  25 turns  84 lines
+    from /home/hatch/agents/agent-c78ab882-8355-4ba3-b97a-7cf0f69905b0/sessions/c78ab882-8355-4ba3-b97a-7cf0f69905b0.jsonl
+2 instruction file(s):
+  context/explicit/system_prompt.md  system-prompt
+    from /home/hatch/workspace/system/system_prompt.md
+  context/repo/_parent-3/AGENTS.md  instructions
+    from /home/hatch/AGENTS.md
+removed before bundling: 12 email addresses, 111 home paths, 91 usernames, 4 credentials
+run record:
+  prompt (other, via standing-order: makefun-new-competition-rescan cron under Derr's 30 Nov standing auto-submit order, from /home/hatch/workspace/makefun/solana-lowest-price-24h-prompt.txt): "Kamu adalah prep worker untuk satu entry make.fun BARU. Baca skill makefun di ~/workspace/custom-skills/makefun/SKILL.md dulu dan ikuti langkah-langkahnya (kit, build, bundle, check). JANGAN submit —…"
+  system prompt: uploaded
+  instruction files: collected (1 file)
+  MCP servers: none used
+warning: /home/hatch/agents/agent-8b079d9f-c5e0-4f7f-a44e-7aaaef8a3d80/sessions/8b079d9f-c5e0-4f7f-a44e-7aaaef8a3d80.jsonl: a Muse app session cut to this repository's work: 2 earlier record(s), from before this repository was first named, left out; of them the developer message in force then is kept
+warning: 0 usage rows attached to the bundle's 2 Muse app sessions (/home/hatch/agents/agent-8b079d9f-c5e0-4f7f-a44e-7aaaef8a3d80/sessions/8b079d9f-c5e0-4f7f-a44e-7aaaef8a3d80.jsonl, /home/hatch/agents/agent-c78ab882-8355-4ba3-b97a-7cf0f69905b0/sessions/c78ab882-8355-4ba3-b97a-7cf0f69905b0.jsonl): this entry will be rejected where transcripts are required. Copy your usage rows out of muse.db as bundle --help shows and bundle again with --muse-usage <file>; if it still reports 0 usage rows attached, the rows of this build are not written yet: Muse writes a turn's usage rows only when the turn ends, so end this turn (a detached or scheduled run has a next turn only if it ends this one with work still pending, such as a subagent still running, so the run resumes when that work is done), and in your next turn run the SELECT again and bundle again. /home/hatch/agents/agent-8b079d9f-c5e0-4f7f-a44e-7aaaef8a3d80/sessions/8b079d9f-c5e0-4f7f-a44e-7aaaef8a3d80.jsonl is a subagent's session (it opens with a [Subagent Context] brief): a subagent's own row is written only once its run completes, so it finishes its work, saying the rows still need attaching, and the top-level agent that started it runs the SELECT with its own agent_id and each subagent's, bundles (taking their sessions) and submits.
+warning: /home/hatch/workspace/makefun/solana-lowest-price-24h-yapp has uncommitted changes (recorded as repo.dirty)
+wrote /home/hatch/workspace/makefun/solana-lowest-price-24h-bundle.tar.gz (227070 bytes, sha256 8ab1fca21046ac2f0ca30990d22096cdb8c70d05b34b3c9e4bccb2caf35e4a3e)
